@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ehr-media-intelligence"
+version = "1.0.0"
+description = "Ingest, FHIR R4-normalize, summarize and semantically search EHR media records."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::UserWarning",
+]

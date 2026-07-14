@@ -1,0 +1,388 @@
+{
+  "source": "SIM-EPIC-EXPORT",
+  "exported_at": "2026-02-11T08:00:00Z",
+  "records": [
+    {
+      "patient": {
+        "mrn": "MRN-1001",
+        "name": "Robert Alan Chen",
+        "dob": "1958-03-14",
+        "gender": "M",
+        "phone": "212-555-0100"
+      },
+      "documents": [
+        {
+          "type": "discharge_summary",
+          "date": "01/22/2026",
+          "title": "Discharge Summary - Cardiology",
+          "text": "62 y/o male admitted for NSTEMI. Underwent PCI with drug-eluting stent to the LAD. Ejection fraction 45%. Discharged on dual antiplatelet therapy, atorvastatin 80mg, and metoprolol. Chief concern: chest pain on exertion. Follow up with cardiology in 2 weeks."
+        },
+        {
+          "type": "imaging_note",
+          "date": "2026-01-20",
+          "title": "Coronary Angiogram Report",
+          "text": "Coronary angiography demonstrates 90% stenosis of the proximal LAD, 40% mid-RCA lesion. Left main is patent. Findings consistent with acute coronary syndrome."
+        }
+      ],
+      "labs": [
+        {
+          "name": "Troponin I",
+          "value": "2.4",
+          "unit": "ng/mL",
+          "date": "2026-01-20",
+          "flag": "H",
+          "reference": "0.00-0.04"
+        }
+      ]
+    },
+    {
+      "patient": {
+        "mrn": "1002",
+        "name": "Maria  Gonzalez",
+        "dob": "07/09/1972",
+        "gender": "female",
+        "phone": ""
+      },
+      "documents": [
+        {
+          "type": "radiology",
+          "date": "2026-02-03",
+          "title": "Chest CT",
+          "text": "CT chest with contrast reveals a 1.8 cm spiculated nodule in the right upper lobe, highly suspicious for malignancy. Mediastinal lymphadenopathy noted. Recommend PET-CT and pulmonary consult."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN1002",
+        "name": "Maria Gonzalez",
+        "dob": "1972-07-09",
+        "gender": "F"
+      },
+      "documents": [
+        {
+          "type": "pathology",
+          "date": "Feb 10, 2026",
+          "title": "Biopsy Pathology Report",
+          "text": "CT-guided biopsy of right upper lobe nodule. Histology confirms adenocarcinoma of the lung. Stage pending PET-CT. EGFR mutation testing ordered."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1003",
+        "name": "James O'Brien",
+        "dob": null,
+        "gender": "male"
+      },
+      "documents": [
+        {
+          "type": "progress_note",
+          "date": "2026-01-30",
+          "title": "Endocrinology Progress Note",
+          "text": "45 y/o male with poorly controlled type 2 diabetes. HbA1c 10.2%. Reports polyuria and fatigue. Started on insulin glargine. Chief concern: uncontrolled blood sugar. Screening for diabetic retinopathy scheduled."
+        }
+      ],
+      "labs": [
+        {
+          "name": "HbA1c",
+          "value": "10.2",
+          "unit": "%",
+          "date": "01/29/2026",
+          "flag": "H",
+          "reference": "4.0-5.6"
+        },
+        {
+          "name": "Fasting Glucose",
+          "value": "212",
+          "unit": "mg/dL",
+          "date": "2026-01-29",
+          "flag": "H",
+          "reference": "70-99"
+        }
+      ]
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1003",
+        "name": "James OBrien",
+        "dob": "1980-11-02",
+        "gender": "M"
+      },
+      "documents": [
+        {
+          "type": "progress_note",
+          "date": "2026-01-30",
+          "title": "Endocrinology Progress Note",
+          "text": "45 y/o male with poorly controlled type 2 diabetes. HbA1c 10.2%. Reports polyuria and fatigue. Started on insulin glargine. Chief concern: uncontrolled blood sugar. Screening for diabetic retinopathy scheduled."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1004",
+        "name": "Aisha Patel",
+        "dob": "1990-15-06",
+        "gender": "2"
+      },
+      "documents": [
+        {
+          "type": "imaging_note",
+          "date": "2026-02-05",
+          "title": "Brain MRI",
+          "text": "MRI brain with and without contrast for chronic headaches. No acute intracranial abnormality. Incidental 4mm meningioma, likely benign. Recommend follow-up imaging in 12 months."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1005",
+        "name": "David Nguyen",
+        "dob": "1965-08-21",
+        "gender": "unknown"
+      },
+      "documents": [
+        {
+          "type": "discharge_summary",
+          "date": "2026/02/08",
+          "title": "Discharge Summary - Nephrology",
+          "text": "60 y/o with chronic kidney disease stage 4 admitted for volume overload. Creatinine 4.1, eGFR 18. Dialysis access planning initiated. Chief concern: shortness of breath and lower extremity edema. Anemia of CKD noted, started on erythropoietin."
+        }
+      ],
+      "labs": [
+        {
+          "name": "Creatinine",
+          "value": "4.1",
+          "unit": "mg/dL",
+          "date": "2026-02-07",
+          "flag": "H",
+          "reference": "0.6-1.3"
+        }
+      ]
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1012",
+        "name": "Elena Vasquez",
+        "dob": "1992-04-18",
+        "gender": "F",
+        "phone": "6465550199"
+      },
+      "documents": [
+        {
+          "type": "progress_note",
+          "date": "2026-02-10",
+          "title": "Psychiatry Intake Note",
+          "text": "32 y/o female presenting with major depressive disorder and passive suicidal ideation without plan. PHQ-9 score 19. Chief concern: persistent low mood and insomnia for 3 months. Started sertraline 50mg. Safety plan reviewed; outpatient follow-up in 1 week."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "1013",
+        "name": "Noah Williams",
+        "dob": "2015-09-03",
+        "gender": "male"
+      },
+      "documents": [
+        {
+          "type": "progress_note",
+          "date": "2026-02-07",
+          "title": "Pediatric Asthma Visit",
+          "text": "10 y/o male with moderate persistent asthma presenting with wheezing and nocturnal cough. Peak flow 65% predicted. Chief concern: asthma exacerbation. Started oral prednisone burst and increased albuterol frequency."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1014",
+        "name": "Priya Sharma",
+        "dob": "1991-11-30",
+        "gender": "2"
+      },
+      "documents": [
+        {
+          "type": "imaging_note",
+          "date": "02/11/2026",
+          "title": "Obstetric Ultrasound",
+          "text": "32 y/o G2P1 at 28 weeks gestation. Fetal biometry consistent with dates. Placenta anterior, amniotic fluid normal. No fetal anomalies detected. Chief concern: routine prenatal surveillance."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1015",
+        "name": "William Hart",
+        "dob": "1948-12-01",
+        "gender": "M"
+      },
+      "documents": [
+        {
+          "type": "radiology",
+          "date": "2026-02-11",
+          "title": "Head CT - Stroke Protocol",
+          "text": "77 y/o male with acute onset left-sided weakness. Non-contrast CT shows no hemorrhage. ASPECTS 8. Findings consistent with acute ischemic stroke in the right MCA territory. CTA ordered for thrombectomy evaluation."
+        },
+        {
+          "type": "discharge_summary",
+          "date": "2026-02-14",
+          "title": "Discharge Summary - Neurology",
+          "text": "Admitted for acute ischemic stroke, treated with IV tPA and mechanical thrombectomy. NIHSS improved from 14 to 4. Chief concern: left hemiparesis. Discharged to acute rehab on aspirin and clopidogrel."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN1015",
+        "name": "Wm Hart",
+        "dob": "1948-12-01",
+        "gender": "1"
+      },
+      "documents": [
+        {
+          "type": "radiology",
+          "date": "2026-02-11",
+          "title": "Head CT - Stroke Protocol",
+          "text": "77 y/o male with acute onset left-sided weakness. Non-contrast CT shows no hemorrhage. ASPECTS 8. Findings consistent with acute ischemic stroke in the right MCA territory. CTA ordered for thrombectomy evaluation."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1016",
+        "name": "Marcus Johnson",
+        "dob": "1985-07-22",
+        "gender": "M"
+      },
+      "documents": [
+        {
+          "type": "progress_note",
+          "date": "2026-01-15",
+          "title": "Infectious Disease Follow-up",
+          "text": "40 y/o male with HIV on ART. Viral load undetectable, CD4 620. Adherent to bictegravir/emtricitabine/tenofovir. Chief concern: medication refill and routine monitoring. No opportunistic infections."
+        }
+      ],
+      "labs": [
+        {
+          "name": "HIV-1 RNA",
+          "value": "<20",
+          "unit": "copies/mL",
+          "date": "2026-01-14",
+          "flag": "",
+          "reference": "<20"
+        }
+      ]
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1017",
+        "name": "Susan Lee",
+        "dob": "1955-02-28",
+        "gender": "female"
+      },
+      "documents": [
+        {
+          "type": "discharge_summary",
+          "date": "2026-02-09",
+          "title": "ICU Discharge Summary",
+          "text": "69 y/o female admitted with septic shock secondary to E. coli UTI. Required vasopressors and broad-spectrum antibiotics. Blood cultures cleared. Chief concern: fever and hypotension. Discharged to SNF on oral antibiotics."
+        }
+      ],
+      "labs": [
+        {
+          "name": "Lactate",
+          "value": "4.8",
+          "unit": "mmol/L",
+          "date": "2026-02-06",
+          "flag": "H",
+          "reference": "0.5-2.2"
+        },
+        {
+          "name": "WBC",
+          "value": "18.2",
+          "unit": "K/uL",
+          "date": "2026-02-06",
+          "flag": "H",
+          "reference": "4.5-11.0"
+        }
+      ]
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1018",
+        "name": "Tyler Brooks",
+        "dob": "2001-08-09",
+        "gender": "M"
+      },
+      "documents": [
+        {
+          "type": "radiology",
+          "date": "2026-02-08",
+          "title": "Right Tibia/Fibula X-ray",
+          "text": "24 y/o male s/p motorcycle accident. Comminuted open fracture of the right tibia with displacement. Soft tissue swelling. Orthopedic surgery consulted for ORIF and wound management."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1019",
+        "name": "Rachel Kim",
+        "dob": "1978-03-25",
+        "gender": "F"
+      },
+      "documents": [
+        {
+          "type": "progress_note",
+          "date": "2026-02-06",
+          "title": "Pulmonology Note",
+          "text": "47 y/o female with severe COPD and chronic hypoxemia. Presenting with increased dyspnea and purulent sputum. Chief concern: COPD exacerbation. Started azithromycin and prednisone; home O2 increased."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": "MRN-1020",
+        "name": "Henrik Johansson",
+        "dob": "1960-05-17",
+        "gender": "M"
+      },
+      "documents": [
+        {
+          "type": "pathology",
+          "date": "2026-02-12",
+          "title": "Colon Biopsy",
+          "text": "Screening colonoscopy with 2.1 cm polyp in the sigmoid colon. Histology: tubular adenoma with low-grade dysplasia. Margins clear. Recommend surveillance colonoscopy in 3 years."
+        }
+      ],
+      "labs": []
+    },
+    {
+      "patient": {
+        "mrn": null,
+        "name": "Ghost Patient",
+        "dob": "1970-01-01",
+        "gender": "U"
+      },
+      "documents": [
+        {
+          "type": "progress_note",
+          "date": "2026-02-01",
+          "title": "Orphan Note",
+          "text": "This record has no MRN and should be dropped during ingestion."
+        }
+      ],
+      "labs": []
+    }
+  ]
+}

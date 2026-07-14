@@ -1,0 +1,123 @@
+# Scanned lab result printouts (OCR text dump).
+# Records separated by a line of equals signs. Fields are "Key: Value";
+# everything after "Report:" is free-text body.
+
+MRN: MRN-1002
+Patient: Maria Gonzalez
+DOB: 07/09/1972
+Sex: Female
+Date: 2026-02-06
+Type: lab_report
+Title: Tumor Marker Panel
+Report: CEA elevated at 12.5 ng/mL (ref < 3.0). CA 19-9 within normal limits.
+Findings support suspicion of pulmonary adenocarcinoma. Recommend oncology referral.
+==============================
+MRN: MRN-1010
+Patient: George Kowalski
+DOB: October 3, 1954
+Sex: M
+Date: 01/25/2026
+Type: lab_report
+Title: Lipid Panel
+Report: Total cholesterol 268 mg/dL, LDL 190 mg/dL, HDL 34 mg/dL, triglycerides 220 mg/dL.
+Markedly elevated LDL. High cardiovascular risk. Recommend high-intensity statin therapy.
+==============================
+MRN: MRN-1004
+Patient: Aisha Patel
+DOB: 1990-06-15
+Sex: Female
+Date: 2026-02-06
+Type: lab_report
+Title: Thyroid Function Tests
+Report: TSH 8.9 mIU/L (elevated), free T4 low-normal. Consistent with subclinical to overt
+hypothyroidism. Recommend levothyroxine and repeat TFTs in 6 weeks.
+==============================
+MRN: MRN-1011
+Patient: Fatima Al-Sayed
+DOB: 1983-01-22
+Sex: F
+Date: 2026-02-02
+Type: imaging_note
+Title: Abdominal Ultrasound
+Report: Right upper quadrant ultrasound shows cholelithiasis with multiple gallstones and
+gallbladder wall thickening suggestive of acute cholecystitis. Surgical consult advised.
+==============================
+MRN: MRN-1009
+Patient: Unknown
+DOB:
+Sex: U
+Date: 2026-02-01
+Type: lab_report
+Title: Iron Studies
+Report: Ferritin 8 ng/mL (low), transferrin saturation 9%. Confirms iron deficiency anemia.
+Recommend oral iron supplementation and evaluation for occult GI blood loss.
+==============================
+MRN: MRN-1012
+Patient: Elena Vasquez
+DOB: 1992-04-18
+Sex: F
+Date: 2026-02-10
+Type: lab_report
+Title: Metabolic Panel
+Report: TSH 2.1 mIU/L (normal), vitamin D 18 ng/mL (low). CBC unremarkable.
+Recommend vitamin D supplementation. No acute metabolic derangement.
+==============================
+MRN: MRN-1013
+Patient: Noah Williams
+DOB: 09/03/2015
+Sex: M
+Date: 2026-02-07
+Type: lab_report
+Title: Pediatric Spirometry Summary
+Report: FEV1 62% predicted, FEV1/FVC ratio reduced. Findings consistent with moderate
+obstructive ventilatory defect. Recommend inhaled corticosteroid controller therapy.
+==============================
+MRN: MRN-1015
+Patient: William Hart
+DOB: December 1, 1948
+Sex: M
+Date: 2026-02-12
+Type: lab_report
+Title: Stroke Labs
+Report: INR 1.0, platelets 210 K/uL, glucose 142 mg/dL. Lipid panel: LDL 118 mg/dL.
+No coagulopathy. Hyperlipidemia noted.
+==============================
+MRN: MRN-1017
+Patient: Susan Lee
+DOB: 1955-02-28
+Sex: Female
+Date: 2026-02-06
+Type: lab_report
+Title: Blood Culture Result
+Report: Blood culture positive for Escherichia coli, pan-sensitive. Urine culture
+>100,000 CFU/mL E. coli. Consistent with urosepsis source.
+==============================
+MRN: MRN-1019
+Patient: Rachel Kim
+DOB: 1978-03-25
+Sex: F
+Date: 2026-02-06
+Type: lab_report
+Title: ABG
+Report: pH 7.32, pCO2 58 mmHg, pO2 62 mmHg on room air. Findings consistent with
+acute on chronic hypercapnic respiratory failure in setting of COPD exacerbation.
+==============================
+MRN: MRN-1021
+Patient: Amara Okafor
+DOB: 1988-06-14
+Sex: F
+Date: 2026-02-13
+Type: lab_report
+Title: D-dimer and Coagulation
+Report: D-dimer 2.8 mcg/mL FEU (elevated). PT/INR normal. Supports clinical suspicion
+for pulmonary embolism; imaging correlation required.
+==============================
+MRN: MRN-1023
+Patient: Mei Lin
+DOB: 2008-04-22
+Sex: F
+Date: 2026-02-11
+Type: lab_report
+Title: Pre-op Labs
+Report: WBC 12.4 K/uL mild leukocytosis, otherwise CBC and BMP within normal limits.
+Cleared for appendectomy from laboratory standpoint.
